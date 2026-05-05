@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="chatbot/chatbot.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | SVSU Helpdesk</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <!-- Chat Button -->
+
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="https://svsu.ac.in/assets/images/logo.png" alt="SVSU Logo" onerror="this.src='https://upload.wikimedia.org/wikipedia/en/thumb/4/47/Shri_Vishwakarma_Skill_University_logo.png/200px-Shri_Vishwakarma_Skill_University_logo.png'"/>
+        <div class="logo-text">
+          <h1>SVSU Helpdesk</h1>
+          <span>Shri Vishwakarma Skill University</span>
+        </div>
+      </a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <h1>Contact Helpdesk</h1>
+    <p>Got a question? Drop us a message — we're here to help.</p>
+  </section>
+
+  <section class="contact-section">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Reach Us</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Village Dudhola, Palwal, Haryana - 121102</p>
+        <p><i class="fas fa-phone"></i> +91 79880 39989</p>
+        <p><i class="fas fa-envelope"></i> admissions@svsu.ac.in</p>
+        <p><i class="fas fa-globe"></i> www.svsu.ac.in</p>
+        <h3 style="margin-top:2rem;">Helpdesk Hours</h3>
+        <p>Monday – Saturday<br>9:00 AM – 5:00 PM</p>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3>Send Your Query</h3>
+        <input type="text" id="name" placeholder="Your Full Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <input type="tel" id="phone" placeholder="Phone Number" required />
+        <select id="topic" required>
+          <option value="">Select Topic</option>
+          <option>Admission Query</option>
+          <option>Course Information</option>
+          <option>Fees & Scholarship</option>
+          <option>Hostel & Campus</option>
+          <option>Other</option>
+        </select>
+        <textarea id="message" rows="5" placeholder="Type your question here..." required></textarea>
+        <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i> Submit Query</button>
+        <p id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-bottom">
+      <p>&copy; 2026 SVSU Helpdesk | Capstone Project.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="chatbot/chatbot.js"></script>
+</body>
+</html>

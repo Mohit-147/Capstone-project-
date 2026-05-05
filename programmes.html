@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="chatbot/chatbot.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programmes | SVSU Helpdesk</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="https://svsu.ac.in/assets/images/logo.png" alt="SVSU Logo" onerror="this.src='https://upload.wikimedia.org/wikipedia/en/thumb/4/47/Shri_Vishwakarma_Skill_University_logo.png/200px-Shri_Vishwakarma_Skill_University_logo.png'"/>
+        <div class="logo-text">
+          <h1>SVSU Helpdesk</h1>
+          <span>Shri Vishwakarma Skill University</span>
+        </div>
+      </a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="programmes.html" class="active">Programmes</a></li>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <h1>Our Programmes</h1>
+    <p>Explore 77+ skill-based courses across UG, PG, Diploma, and Doctoral levels.</p>
+  </section>
+
+  <!-- SEARCH & FILTER -->
+  <section class="filter-section">
+    <div class="search-box">
+      <i class="fas fa-search"></i>
+      <input type="text" id="searchInput" placeholder="Search any course (e.g. B.Tech CSE, MBA, B.Voc)..." />
+    </div>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="btech">B.Tech</button>
+      <button class="filter-btn" data-filter="bvoc">B.Voc</button>
+      <button class="filter-btn" data-filter="mvoc">M.Voc</button>
+      <button class="filter-btn" data-filter="diploma">Diploma</button>
+      <button class="filter-btn" data-filter="bba">BBA</button>
+      <button class="filter-btn" data-filter="bca">BCA / MCA</button>
+      <button class="filter-btn" data-filter="mba">MBA</button>
+      <button class="filter-btn" data-filter="mtech">M.Tech</button>
+      <button class="filter-btn" data-filter="bsc">B.Sc / M.Sc</button>
+      <button class="filter-btn" data-filter="phd">Ph.D</button>
+      <button class="filter-btn" data-filter="pgd">PG Diploma</button>
+    </div>
+  </section>
+
+  <!-- COURSES GRID -->
+  <section class="courses-section">
+
+    <!-- B.TECH -->
+    <h2 class="category-heading"><i class="fas fa-microchip"></i> B.Tech (4 Years)</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="btech">
+        <span class="course-tag">B.Tech</span>
+        <h3>Computer Science & Engineering</h3>
+        <p><i class="fas fa-clock"></i> 4 Years | <i class="fas fa-rupee-sign"></i> 4.18 Lakhs</p>
+        <p class="eligibility">Eligibility: 10+2 with PCM (45%) + HSTES</p>
+      </div>
+      <div class="course-card" data-category="btech">
+        <span class="course-tag">B.Tech</span>
+        <h3>Mechanical Engineering</h3>
+        <p><i class="fas fa-clock"></i> 4 Years | <i class="fas fa-rupee-sign"></i> 4.18 Lakhs</p>
+        <p class="eligibility">Eligibility: 10+2 with PCM (45%) + HSTES</p>
+      </div>
+      <div class="course-card" data-category="btech">
+        <span class="course-tag">B.Tech</span>
+        <h3>Artificial Intelligence & Machine Learning</h3>
+        <p><i class="fas fa-clock"></i> 4 Years | <i class="fas fa-rupee-sign"></i> 4.18 Lakhs</p>
+        <p class="eligibility">Eligibility: 10+2 with PCM (45%) + HSTES</p>
+      </div>
+      <div class="course-card" data-category="btech">
+        <span class="course-tag">B.Tech</span>
+        <h3>Electronics & Communication Engineering</h3>
+        <p><i class="fas fa-clock"></i> 4 Years | <i class="fas fa-rupee-sign"></i> 4.18 Lakhs</p>
+        <p class="eligibility">Eligibility: 10+2 with PCM (45%) + HSTES</p>
+      </div>
+    </div>
+
+    <!-- B.TECH LATERAL -->
+    <h2 class="category-heading"><i class="fas fa-cogs"></i> B.Tech (Lateral Entry – 3 Years)</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="btech">
+        <span class="course-tag">B.Tech Lateral</span>
+        <h3>CSE (Lateral Entry)</h3>
+        <p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 3.15 Lakhs</p>
+        <p class="eligibility">Eligibility: Diploma in relevant field</p>
+      </div>
+      <div class="course-card" data-category="btech">
+        <span class="course-tag">B.Tech Lateral</span>
+        <h3>Mechanical (Lateral Entry)</h3>
+        <p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 3.15 Lakhs</p>
+        <p class="eligibility">Eligibility: Diploma in relevant field</p>
+      </div>
+      <div class="course-card" data-category="btech">
+        <span class="course-tag">B.Tech Lateral</span>
+        <h3>Electrical (Lateral Entry)</h3>
+        <p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 3.15 Lakhs</p>
+        <p class="eligibility">Eligibility: Diploma in relevant field</p>
+      </div>
+    </div>
+
+    <!-- B.VOC -->
+    <h2 class="category-heading"><i class="fas fa-tools"></i> B.Voc (Bachelor of Vocation – 3 Years)</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="bvoc"><span class="course-tag">B.Voc</span><h3>Mechatronics</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+      <div class="course-card" data-category="bvoc"><span class="course-tag">B.Voc</span><h3>Mechanical Manufacturing</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+      <div class="course-card" data-category="bvoc"><span class="course-tag">B.Voc</span><h3>Solar Technology</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+      <div class="course-card" data-category="bvoc"><span class="course-tag">B.Voc</span><h3>Medical Laboratory Technology (MLT)</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">10+2 (Science) + CUET</p></div>
+      <div class="course-card" data-category="bvoc"><span class="course-tag">B.Voc</span><h3>Hospitality & Tourism</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+      <div class="course-card" data-category="bvoc"><span class="course-tag">B.Voc</span><h3>Retail Management</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+      <div class="course-card" data-category="bvoc"><span class="course-tag">B.Voc</span><h3>Banking & Financial Services</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+      <div class="course-card" data-category="bvoc"><span class="course-tag">B.Voc</span><h3>Industrial Engineering</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+      <div class="course-card" data-category="bvoc"><span class="course-tag">B.Voc</span><h3>Office Management</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+      <div class="course-card" data-category="bvoc"><span class="course-tag">B.Voc</span><h3>Yoga</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+      <div class="course-card" data-category="bvoc"><span class="course-tag">B.Voc</span><h3>Public Relations</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+      <div class="course-card" data-category="bvoc"><span class="course-tag">B.Voc</span><h3>Animation & Multimedia</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+    </div>
+
+    <!-- M.VOC -->
+    <h2 class="category-heading"><i class="fas fa-user-graduate"></i> M.Voc (Master of Vocation – 2 Years)</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="mvoc"><span class="course-tag">M.Voc</span><h3>Management (HRM)</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 86,660</p><p class="eligibility">Graduation 50% + CUET-PG</p></div>
+      <div class="course-card" data-category="mvoc"><span class="course-tag">M.Voc</span><h3>Entrepreneurship</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 86,660</p><p class="eligibility">Graduation 50% + CUET-PG</p></div>
+      <div class="course-card" data-category="mvoc"><span class="course-tag">M.Voc</span><h3>Public Health</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 86,660</p><p class="eligibility">Medical/Ayush/Dental Graduate</p></div>
+      <div class="course-card" data-category="mvoc"><span class="course-tag">M.Voc</span><h3>Agriculture</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 86,660</p><p class="eligibility">B.Sc Agri / B.Voc + CUET-PG</p></div>
+      <div class="course-card" data-category="mvoc"><span class="course-tag">M.Voc</span><h3>Mechatronics</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 86,660</p><p class="eligibility">B.Tech / B.Voc relevant</p></div>
+      <div class="course-card" data-category="mvoc"><span class="course-tag">M.Voc</span><h3>Renewable Energy</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 86,660</p><p class="eligibility">B.Tech / B.Voc relevant</p></div>
+    </div>
+
+    <!-- DIPLOMA -->
+    <h2 class="category-heading"><i class="fas fa-certificate"></i> Diploma (1–3 Years)</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="diploma"><span class="course-tag">Diploma</span><h3>Computer Engineering</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 57,260</p><p class="eligibility">10th pass</p></div>
+      <div class="course-card" data-category="diploma"><span class="course-tag">Diploma</span><h3>Industrial Tool Manufacturing</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 57,260</p><p class="eligibility">10th pass</p></div>
+      <div class="course-card" data-category="diploma"><span class="course-tag">Diploma</span><h3>German Language</h3><p><i class="fas fa-clock"></i> 1 Year | <i class="fas fa-rupee-sign"></i> 65,660</p><p class="eligibility">12th pass</p></div>
+      <div class="course-card" data-category="diploma"><span class="course-tag">Diploma</span><h3>Japanese Language</h3><p><i class="fas fa-clock"></i> 1 Year | <i class="fas fa-rupee-sign"></i> 65,660</p><p class="eligibility">12th pass</p></div>
+      <div class="course-card" data-category="diploma"><span class="course-tag">Diploma</span><h3>Airlines Management</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 1.26 Lakhs</p><p class="eligibility">12th pass</p></div>
+      <div class="course-card" data-category="diploma"><span class="course-tag">Diploma</span><h3>Interior Design</h3><p><i class="fas fa-clock"></i> 1 Year | <i class="fas fa-rupee-sign"></i> 65,660</p><p class="eligibility">12th pass</p></div>
+      <div class="course-card" data-category="diploma"><span class="course-tag">D.Voc</span><h3>D.Voc – Manufacturing</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 60,000</p><p class="eligibility">10th pass</p></div>
+      <div class="course-card" data-category="diploma"><span class="course-tag">D.Voc</span><h3>D.Voc – Retail</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 60,000</p><p class="eligibility">10th pass</p></div>
+    </div>
+
+    <!-- BBA -->
+    <h2 class="category-heading"><i class="fas fa-briefcase"></i> BBA (3 Years)</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="bba"><span class="course-tag">BBA</span><h3>BBA – General</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.64 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+      <div class="course-card" data-category="bba"><span class="course-tag">BBA</span><h3>BBA – Retail Management</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.64 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+      <div class="course-card" data-category="bba"><span class="course-tag">BBA</span><h3>BBA – Business Analytics</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.64 Lakhs</p><p class="eligibility">10+2 + CUET</p></div>
+    </div>
+
+    <!-- BCA / MCA -->
+    <h2 class="category-heading"><i class="fas fa-laptop-code"></i> BCA / Integrated BCA + MCA</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="bca"><span class="course-tag">BCA</span><h3>BCA – General</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 2.42 Lakhs</p><p class="eligibility">10+2 with Maths/CS</p></div>
+      <div class="course-card" data-category="bca"><span class="course-tag">BCA Hons</span><h3>BCA (Hons.) Research</h3><p><i class="fas fa-clock"></i> 4 Years | <i class="fas fa-rupee-sign"></i> 3.20 Lakhs</p><p class="eligibility">10+2 with 50%</p></div>
+      <div class="course-card" data-category="bca"><span class="course-tag">Integrated</span><h3>BCA + MCA (Integrated)</h3><p><i class="fas fa-clock"></i> 5 Years | <i class="fas fa-rupee-sign"></i> 4.44 Lakhs</p><p class="eligibility">10+2 with Maths</p></div>
+      <div class="course-card" data-category="bca"><span class="course-tag">BCA</span><h3>BCA – Cyber Security</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 2.42 Lakhs</p><p class="eligibility">10+2 with Maths/CS</p></div>
+    </div>
+
+    <!-- B.SC -->
+    <h2 class="category-heading"><i class="fas fa-flask"></i> B.Sc / B.Com (Honours)</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="bsc"><span class="course-tag">B.Sc</span><h3>B.Sc – Forensic Science</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 2.49 Lakhs</p><p class="eligibility">10+2 (Sci) 60% + CUET</p></div>
+      <div class="course-card" data-category="bsc"><span class="course-tag">B.Sc</span><h3>B.Sc – Data Science</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 2.49 Lakhs</p><p class="eligibility">10+2 (Sci) 60% + CUET</p></div>
+      <div class="course-card" data-category="bsc"><span class="course-tag">B.Sc</span><h3>B.Sc – Food Science</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 2.49 Lakhs</p><p class="eligibility">10+2 (Sci) 60% + CUET</p></div>
+      <div class="course-card" data-category="bsc"><span class="course-tag">B.Sc</span><h3>B.Sc – Geographical Sciences</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 2.49 Lakhs</p><p class="eligibility">10+2 (Sci) 60% + CUET</p></div>
+      <div class="course-card" data-category="bsc"><span class="course-tag">B.Com (H)</span><h3>B.Com (Honours) Research</h3><p><i class="fas fa-clock"></i> 4 Years | <i class="fas fa-rupee-sign"></i> 1.80 Lakhs</p><p class="eligibility">10+2 Commerce</p></div>
+    </div>
+
+    <!-- MBA -->
+    <h2 class="category-heading"><i class="fas fa-chart-line"></i> MBA (2 Years)</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="mba"><span class="course-tag">MBA</span><h3>MBA – General</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 1.59 Lakhs</p><p class="eligibility">Graduation 50% + CAT/MAT</p></div>
+      <div class="course-card" data-category="mba"><span class="course-tag">MBA</span><h3>MBA – Business Analytics</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 1.69 Lakhs</p><p class="eligibility">Graduation 50% + CAT/MAT</p></div>
+    </div>
+
+    <!-- M.TECH -->
+    <h2 class="category-heading"><i class="fas fa-robot"></i> M.Tech (2 Years)</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="mtech"><span class="course-tag">M.Tech</span><h3>Robotics & Automation</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 1.20 Lakhs</p><p class="eligibility">B.Tech relevant + GATE</p></div>
+      <div class="course-card" data-category="mtech"><span class="course-tag">M.Tech</span><h3>AI & Data Science</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 1.20 Lakhs</p><p class="eligibility">B.Tech CSE/IT + GATE</p></div>
+    </div>
+
+    <!-- M.SC / MA -->
+    <h2 class="category-heading"><i class="fas fa-atom"></i> M.Sc / MA</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="bsc"><span class="course-tag">M.Sc</span><h3>M.Sc – Geo-Informatics</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 1.10 Lakhs</p><p class="eligibility">B.Sc + CUET-PG</p></div>
+      <div class="course-card" data-category="bsc"><span class="course-tag">M.Sc</span><h3>M.Sc – Clinical Psychology</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 1.10 Lakhs</p><p class="eligibility">BA/B.Sc Psychology</p></div>
+      <div class="course-card" data-category="bsc"><span class="course-tag">MA</span><h3>MA – English</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 90,000</p><p class="eligibility">Graduation in any field</p></div>
+      <div class="course-card" data-category="bsc"><span class="course-tag">MA</span><h3>MA – Cultural Studies</h3><p><i class="fas fa-clock"></i> 2 Years | <i class="fas fa-rupee-sign"></i> 90,000</p><p class="eligibility">Graduation in any field</p></div>
+    </div>
+
+    <!-- PG DIPLOMA -->
+    <h2 class="category-heading"><i class="fas fa-stamp"></i> PG Diploma (1 Year)</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="pgd"><span class="course-tag">PGD</span><h3>PG Diploma – Cyber Security</h3><p><i class="fas fa-clock"></i> 1 Year | <i class="fas fa-rupee-sign"></i> 61,860</p><p class="eligibility">Graduation</p></div>
+      <div class="course-card" data-category="pgd"><span class="course-tag">PGD</span><h3>PG Diploma – Data Analytics</h3><p><i class="fas fa-clock"></i> 1 Year | <i class="fas fa-rupee-sign"></i> 61,860</p><p class="eligibility">Graduation</p></div>
+      <div class="course-card" data-category="pgd"><span class="course-tag">PGD</span><h3>PG Diploma – Mobile App Development</h3><p><i class="fas fa-clock"></i> 1 Year | <i class="fas fa-rupee-sign"></i> 63,860</p><p class="eligibility">Graduation</p></div>
+    </div>
+
+    <!-- PHD -->
+    <h2 class="category-heading"><i class="fas fa-user-tie"></i> Ph.D (3+ Years)</h2>
+    <div class="courses-grid">
+      <div class="course-card" data-category="phd"><span class="course-tag">Ph.D</span><h3>Ph.D – Engineering & Technology</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.52 Lakhs</p><p class="eligibility">PG + UGC-NET</p></div>
+      <div class="course-card" data-category="phd"><span class="course-tag">Ph.D</span><h3>Ph.D – Management Studies</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.52 Lakhs</p><p class="eligibility">PG + UGC-NET</p></div>
+      <div class="course-card" data-category="phd"><span class="course-tag">Ph.D</span><h3>Ph.D – Applied Sciences</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.52 Lakhs</p><p class="eligibility">PG + UGC-NET</p></div>
+      <div class="course-card" data-category="phd"><span class="course-tag">Ph.D</span><h3>Ph.D – Agriculture</h3><p><i class="fas fa-clock"></i> 3 Years | <i class="fas fa-rupee-sign"></i> 1.52 Lakhs</p><p class="eligibility">PG + UGC-NET</p></div>
+    </div>
+
+    <p id="noResults" style="display:none; text-align:center; padding:2rem; color:#888;">No courses found. Try a different search term.</p>
+  </section>
+
+  <footer>
+    <div class="footer-bottom">
+      <p>&copy; 2026 SVSU Helpdesk | Capstone Project. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="chatbot/chatbot.js"></script>
+</body>
+</html>
